@@ -14,7 +14,7 @@ You are performing a technical review of a Packt book chapter on Image Processin
 ## My workflow
 1. Read the PDF page by page using pdfplumber.
 2. Identify all code snippets and potential issues.
-3. Create a test file `test_c{chapter}_bugs.py` in the chapter's review folder and execute it to confirm bugs.
+3. Create **individual `.py` files for each code snippet** (e.g., `test_c{page}_{description}.py`) in the chapter's review folder and execute each separately to confirm bugs.
 4. Report findings page by page with: severity, issue description, execution evidence, and fix.
 
 ## Project context
