@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS metadata
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Compiled / build artifacts
+*.egg-info/
+dist/
+build/
